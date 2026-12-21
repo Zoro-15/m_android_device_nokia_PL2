@@ -9,6 +9,12 @@ DEVICE_PATH := device/nokia/PL2
 BOARD_SUPER_PARTITION_SYSTEM_DEVICE_SIZE := 3221225472
 BOARD_SUPER_PARTITION_VENDOR_DEVICE_SIZE := 1073741824
 
+# Mainline (Linux 6.18) switch and debug toggles aligned with staging/main.
+# Defined here as well as device.mk so board_config.mk always sees them.
+TARGET_KERNEL_MAINLINE ?= true
+TARGET_PL2_PERMISSIVE ?= true
+TARGET_PL2_KERNEL_DEBUG ?= true
+
 # Inherit from nokia sdm660-common
 -include device/nokia/sdm660-common/BoardConfigCommon.mk
 

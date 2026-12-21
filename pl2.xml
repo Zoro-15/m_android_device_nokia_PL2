@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote name="github" fetch="https://github.com" />
+  <!-- Uses LineageOS's built-in "github" remote from default.xml -->
 
   <!-- Device Trees -->
   <project path="device/nokia/PL2" name="Zoro-15/m_android_device_nokia_PL2" revision="lineage-24.0" remote="github" />
