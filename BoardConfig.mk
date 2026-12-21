@@ -35,7 +35,11 @@ TARGET_SCREEN_DENSITY := 420
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
 
 # Kernel
+ifeq ($(TARGET_KERNEL_MAINLINE),true)
+BOARD_KERNEL_APPEND_DTBS := qcom/sdm630-nokia-pl2.dtb
+else
 TARGET_KERNEL_CONFIG += vendor/nokia/PL2.config
+endif
 
 # Properties
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop

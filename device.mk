@@ -3,6 +3,11 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Mainline (Linux 6.18) switch and debug toggles aligned with staging/main.
+TARGET_KERNEL_MAINLINE ?= true
+TARGET_PL2_PERMISSIVE ?= true
+TARGET_PL2_KERNEL_DEBUG ?= true
+
 # Inherit from nokia sdm660-common
 $(call inherit-product, device/nokia/sdm660-common/common.mk)
 
