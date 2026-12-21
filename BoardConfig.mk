@@ -36,7 +36,8 @@ DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
 
 # Kernel
 ifeq ($(TARGET_KERNEL_MAINLINE),true)
-BOARD_KERNEL_APPEND_DTBS := qcom/sdm630-nokia-pl2.dtb
+TARGET_FORCE_PREBUILT_KERNEL := true
+TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/prebuilts/Image.gz-dtb
 else
 TARGET_KERNEL_CONFIG += vendor/nokia/PL2.config
 endif
