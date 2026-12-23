@@ -6,6 +6,9 @@
   <project path="device/nokia/PL2" name="Zoro-15/m_android_device_nokia_PL2" revision="lineage-24.0" remote="github" />
   <project path="device/nokia/sdm660-common" name="Zoro-15/m_android_device_nokia_sdm660-common" revision="lineage-24.0" remote="github" />
 
+  <!-- Kernel Headers (4.19 CAF, for generated_kernel_headers only) -->
+  <project path="kernel/nokia/sdm660" name="LineageOS/android_kernel_nokia_sdm660" revision="lineage-24.0" remote="github" />
+
   <!-- Kernel Source (Linux 6.18 mainline) -->
   <project path="kernel/nokia/sdm630-mainline" name="Zoro-15/android_kernel_nokia_sdm630-mainline" revision="staging/main" remote="github" />
 
